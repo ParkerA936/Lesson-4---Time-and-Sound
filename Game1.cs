@@ -44,7 +44,7 @@ namespace Lesson_4___Time_and_Sound
             seconds = 0;
             exploded = false;
             base.Initialize();
-        }
+        }/////hiuhuhu
 
         protected override void LoadContent()
         {
